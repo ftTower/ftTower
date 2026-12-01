@@ -7,7 +7,6 @@
 
 
 
-<h2 align="center">Projects</h2>
 
 <div align="center">
 <table>
@@ -77,8 +76,6 @@
 
 
 
-<h2 align="center">GitHub Statistics</h2>
-
 <div align="center">
   <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs?username=ftTower&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b949e&text_color=c9d1d9&icon_color=8b949e&langs_count=6" alt="Top Languages" width="350" />
 </div>
@@ -89,11 +86,6 @@
 
 <h2 align="center">Connect With Me</h2>
 
-<!-- <div align="center">
-  <a href="https://tauer.dev" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-tauer.dev-090909?style=for-the-badge&logoColor=white&labelColor=1c1c1c" alt="Portfolio" />
-  </a>
-</div> -->
 
 <br/>
 
